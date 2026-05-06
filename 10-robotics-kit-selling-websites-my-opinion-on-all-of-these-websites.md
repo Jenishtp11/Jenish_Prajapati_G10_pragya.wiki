@@ -1,4 +1,4 @@
-# 🤖 DIY Robotics Kit Websites – Individual Evaluation Tables
+ DIY Robotics Kit Websites – Individual Evaluation Tables
 
 ## 1. Robocraze
 | Criteria | Details |

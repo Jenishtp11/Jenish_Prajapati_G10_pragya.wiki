@@ -1,3 +1,14 @@
+- Robocraze: https://robocraze.com  
+- KitsGuru: https://kitsguru.com  
+- RoboKreeda: https://robokreeda.com  
+- Robokits India: https://robokits.co.in  
+- IEM Robotics: https://iemrobotics.com  
+- RoboKid: https://robokid.in  
+- RoboTechMinds: https://robotechminds.com  
+- ThinkRobotics: https://thinkrobotics.com  
+- Robu.in: https://robu.in  
+- ProBots: https://probots.co.in  
+
  DIY Robotics Kit Websites – Individual Evaluation Tables
 
 ## 1. Robocraze

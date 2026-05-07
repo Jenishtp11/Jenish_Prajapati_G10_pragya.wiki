@@ -1,4 +1,4 @@
-Day | Task | Description | Expected Outcome |
+Day | Task | Description | Expected Outcome | 
 |-----|------|------------|-----------------|
 | Day 1 | Setup | Create GitHub repository, enable Wiki, create pages | Repo and all pages created |
 | Day 2 | Markdown Basics | Learn headings, lists, tables, formatting | Properly formatted Wiki pages |

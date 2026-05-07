@@ -23,7 +23,7 @@
 
 ### Conclusion
 Robocraze is a balanced and reliable platform suitable for students, beginners, and hobbyists.  
-:contentReference[oaicite:0]{index=0}
+
 
 ---
 
@@ -143,7 +143,7 @@ RoboTechMinds focuses more on robotics education and training.
 
 ### Conclusion
 ThinkRobotics is best suited for advanced robotics and AI development.  
-:contentReference[oaicite:1]{index=1}
+
 
 ---
 

@@ -9,7 +9,7 @@
 - Robu.in: https://robu.in  
 - ProBots: https://probots.co.in  
 
- DIY Robotics Kit Websites – Individual Evaluation Tables
+ DIY Robotics Kit Websites – Individual Evaluation Tables in my opinion
 
 ## 1. Robocraze
 | Criteria | Details |

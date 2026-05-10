@@ -22,3 +22,6 @@ Details: Created an account to analyse all famous kit-selling websites and creat
 
 Activity: Establishment of Log.
 Details: Created a log to track proceedings taking place in the robotics field of DIY kits.
+
+10/05/2026
+created an Excel worksheet and updated it

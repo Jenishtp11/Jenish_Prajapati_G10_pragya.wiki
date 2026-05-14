@@ -25,3 +25,6 @@ Details: Created a log to track proceedings taking place in the robotics field o
 
 10/05/2026
 created an Excel worksheet and updated it
+
+14/05/26
+Gave every website's pages finishing touches
